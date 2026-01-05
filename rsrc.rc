@@ -1,0 +1,110 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Deutsch (Deutschland) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_DEU)
+#ifdef _WIN32
+LANGUAGE LANG_GERMAN, SUBLANG_GERMAN
+#pragma code_page(1252)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_MAINDLG, DIALOG
+    BEGIN
+        LEFTMARGIN, 2
+        RIGHTMARGIN, 135
+        TOPMARGIN, 1
+        BOTTOMMARGIN, 127
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_MAINDLG DIALOGEX 0, 0, 138, 129
+STYLE DS_SYSMODAL | DS_SETFONT | DS_MODALFRAME | DS_3DLOOK | WS_MINIMIZEBOX | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_OVERLAPPEDWINDOW | WS_EX_TOOLWINDOW
+CAPTION "BF2142 Demo SpeedUp"
+FONT 8, "Verdana", 400, 0, 0x0
+BEGIN
+    CTEXT           "BF2142 Demo SpeedUp by mst v0.2",IDC_STATIC,0,4,135,8
+    PUSHBUTTON      "&About",IDC_ABOUT,11,105,50,14,BS_FLAT
+    PUSHBUTTON      "E&xit",IDC_EXIT,78,105,50,14,BS_FLAT
+    GROUPBOX        "Hotkeys",IDC_STATIC,2,20,133,78
+    LTEXT           "Numpad 2 -  SpeedUp 10",IDC_STATIC,24,39,95,10
+    LTEXT           "www.mst-gaming.de",IDC_STATIC,29,87,81,8,WS_DISABLED
+    LTEXT           "Numpad 3 -  SpeedUp 35",IDC_STATIC,24,47,89,10,SS_CENTERIMAGE
+    LTEXT           "Numpad 4 -  SpeedUp 60",IDC_STATIC,24,56,89,10,SS_CENTERIMAGE
+    LTEXT           "Numpad 1 -  SpeedUp 1",IDC_STATIC,24,30,108,10
+    LTEXT           "Numpad 5 -  SpeedUp 100",IDC_STATIC,24,65,95,10,SS_CENTERIMAGE
+    LTEXT           "Numpad 6 -  SpeedUp 200",IDC_STATIC,24,75,95,10,SS_CENTERIMAGE
+    CTEXT           "(private version)",IDC_STATIC,0,12,135,8
+END
+
+
+
+#endif    // Deutsch (Deutschland) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
